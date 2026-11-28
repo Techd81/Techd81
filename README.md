@@ -23,5 +23,5 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Techd81&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Techd81&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </p>
